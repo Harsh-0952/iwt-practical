@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Square Two Food Court Menu - CSS Flexbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="menu-header">
+      <div class="header-top">
+        <span class="badge-left">Square Two Campus Cafe</span>
+        <span class="badge-right">OPEN: 08:00 AM - 11:00 PM</span>
+      </div>
+      <h1>HOSTEL AND CAMPUS EXPRESS FOOD MENU</h1>
+      <p class="header-sub">Responsive Flexbox Catalogue | Alignment, Direction, Wrapping and Sizing</p>
+    </header>
+
+    <main class="menu-container">
+      <article class="food-card">
+        <div class="card-head">
+          <h2>1. Paneer Tikka Wrap</h2>
+          <span class="price-tag">Rs. 90</span>
+        </div>
+        <p class="food-desc">Char-grilled cottage cheese cubes, mint chutney, crunchy onions, and house spices rolled in a warm whole-wheat tortilla.</p>
+        <div class="card-foot">
+          <span class="category veg">PURE VEG</span>
+          <span class="prep-time">Prep: 10 Mins</span>
+        </div>
+      </article>
+
+      <article class="food-card">
+        <div class="card-head">
+          <h2>2. Masala Cheese Maggi</h2>
+          <span class="price-tag">Rs. 60</span>
+        </div>
+        <p class="food-desc">Classic double-masala noodles tossed with sweet corn, capsicum, butter, and melted cheddar cheese for late-night study sessions.</p>
+        <div class="card-foot">
+          <span class="category veg">BESTSELLER</span>
+          <span class="prep-time">Prep: 8 Mins</span>
+        </div>
+      </article>
+
+      <article class="food-card">
+        <div class="card-head">
+          <h2>3. Amritsari Kulcha Plate</h2>
+          <span class="price-tag">Rs. 110</span>
+        </div>
+        <p class="food-desc">Two crisp tandoori potato-stuffed kulchas served with spicy pindi chole, pickled onions, and chilled sweet lassi.</p>
+        <div class="card-foot">
+          <span class="category combo">COMBO MEAL</span>
+          <span class="prep-time">Prep: 15 Mins</span>
+        </div>
+      </article>
+
+      <article class="food-card">
+        <div class="card-head">
+          <h2>4. Peri-Peri Fries and Dip</h2>
+          <span class="price-tag">Rs. 80</span>
+        </div>
+        <p class="food-desc">Golden crispy potato fries dusted with spicy African peri-peri seasoning and served alongside creamy garlic mayonnaise.</p>
+        <div class="card-foot">
+          <span class="category spicy">SPICY SNACK</span>
+          <span class="prep-time">Prep: 7 Mins</span>
+        </div>
+      </article>
+
+      <article class="food-card">
+        <div class="card-head">
+          <h2>5. Hazelnut Cold Coffee</h2>
+          <span class="price-tag">Rs. 85</span>
+        </div>
+        <p class="food-desc">Rich espresso blended with chilled milk, roasted hazelnut syrup, and a scoop of vanilla ice cream topped with cocoa.</p>
+        <div class="card-foot">
+          <span class="category drink">BEVERAGE</span>
+          <span class="prep-time">Prep: 5 Mins</span>
+        </div>
+      </article>
+
+      <article class="food-card">
+        <div class="card-head">
+          <h2>6. Classic Aloo Tikki Burger</h2>
+          <span class="price-tag">Rs. 70</span>
+        </div>
+        <p class="food-desc">Herb-crusted potato patty layered with fresh lettuce, tomato slices, cheese slice, and tangy chipotle sauce in a toasted bun.</p>
+        <div class="card-foot">
+          <span class="category veg">VALUE PICK</span>
+          <span class="prep-time">Prep: 9 Mins</span>
+        </div>
+      </article>
+    </main>
+
+    <footer class="menu-footer">
+      <span>Experiment No. 14 | Responsive Food Menu using CSS Flexbox</span>
+      <span>Square Two Food Court - Chitkara University</span>
+    </footer>
+  </div>
+</body>
+</html>
+SORCE CODE -2
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: lightgray;
+  color: black;
+}
+
+/* Flexbox Vertical Direction for Full-Page Layout */
+.page-wrapper {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-header {
+  background-color: darkred;
+  color: white;
+  padding: 14px 28px;
+  border-bottom: 5px solid gold;
+}
+
+/* Flexbox Row Alignment & Spacing */
+.header-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.badge-left {
+  background-color: firebrick;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.badge-right {
+  background-color: yellow;
+  color: black;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.menu-header h1 {
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.header-sub {
+  font-size: 13px;
+  color: lightyellow;
+  margin-top: 3px;
+}
+
+/* Flexbox Responsive Wrapping, Spacing & Sizing */
+.menu-container {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 14px;
+  padding: 14px 28px;
+}
+
+/* Flex Sizing: grow = 1, shrink = 1, basis = 48% (2 columns on desktop) */
+.food-card {
+  flex: 1 1 48%;
+  background-color: white;
+  border-radius: 6px;
+  padding: 12px 16px;
+  border-left: 6px solid darkred;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid gainsboro;
+  padding-bottom: 5px;
+}
+
+.card-head h2 {
+  font-size: 16px;
+  color: black;
+  text-transform: uppercase;
+}
+
+.price-tag {
+  background-color: darkgreen;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.food-desc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: darkslategray;
+  margin: 6px 0;
+}
+
+.card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+}
+
+.veg {
+  background-color: green;
+}
+
+.combo {
+  background-color: navy;
+}
+
+.spicy {
+  background-color: crimson;
+}
+
+.drink {
+  background-color: teal;
+}
+
+.prep-time {
+  font-size: 12px;
+  font-weight: bold;
+  color: dimgray;
+}
+
+.menu-footer {
+  background-color: black;
+  color: white;
+  padding: 8px 28px;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Responsive Breakpoint for Narrow Screens */
+@media (max-width: 768px) {
+  html, body, .page-wrapper {
+    height: auto;
+    overflow: auto;
+  }
+  .food-card {
+    flex: 1 1 100%;
+  }
+}
+
+/* Full Single A4 Portrait Page Fit for Print / PDF */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  html, body, .page-wrapper {
+    height: 297mm;
+    width: 210mm;
+    overflow: hidden;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .menu-container {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 12px 22px;
+  }
+  .food-card {
+    flex: 1;
+    width: 100%;
+  }
+}
